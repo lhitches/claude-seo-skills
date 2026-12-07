@@ -23,7 +23,7 @@ The three verdicts:
    normal re-sorting. Changing pages now destroys your ability to tell what worked.
 
 Built by Hawk Academy. Last updated: 30 October 2026. Google's list of updates in this file runs to
-10 November 2026.
+10 November 2026, checked against Google's dashboard on 8 December 2026.
 
 ## Intake (do this FIRST, one question at a time)
 
@@ -68,6 +68,8 @@ Use the table in "Google's logged updates" below. If you can browse, also open
 https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history and check for anything logged
 after 10 November 2026. An update starts on the entry that says it was released. A preannouncement,
 where Google says an update is scheduled, comes before that.
+
+**Announced, not yet released (as of 8 December 2026):** the [December 2026 core update](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), preannounced on 24 November 2026 and scheduled for December 2026. Google says it improves how its systems understand and rank relevant content, including for longer and more complex questions, and personalised results for people who have personalisation turned on. A drop that started before its release is not this update. If you can browse, check the dashboard for its release date before you give a verdict.
 
 For the drop start date, list every incident whose window covers it, counting the window as the
 rollout start to the rollout end plus 7 days. Then say plainly:
