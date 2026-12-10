@@ -50,7 +50,7 @@ An AI reads your pages when the words are in the HTML, in order, and the answer 
 - [Do next] **Each page answers its main question in the first lines.** AI tools lift short passages. A page that warms up for three paragraphs gives them nothing to lift. Tool: Is My Page Better? (https://hawkacademy.co/seo-tools/ai-search-page-audit/).
 - [Do next] **Headings run in order, and the content sits in a main area.** One H1, then H2s, then H3s, with no skipped levels. The main tag marks where the real content starts. Tool: Is My Page Better? (https://hawkacademy.co/seo-tools/ai-search-page-audit/).
 - [Do next] **Key facts are in text and tables.** Images, PDFs and closed tabs hide them. Prices, hours and specs locked in a picture are hard for a bot to read.
-- [Do next] **Images have alt text, a short written description of each image.** Our own audit flagged pages under 90% coverage, so check your top templates first.
+- [Do next] **Images have alt text, a short written description of each image.** Check your top templates first, because one template can cover hundreds of pages.
 
 ## 4. Does it know who you are?
 
