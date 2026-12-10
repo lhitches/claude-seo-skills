@@ -17,7 +17,7 @@ From Hawk Academy (https://hawkacademy.co/resources/agentic-search-checklist), b
 ## Rules
 
 - Plain words. The reader is a business owner, so define any technical term in the sentence that uses it.
-- AI agents acting for a person are still rare (StudioHawk's logs on four subdomains: 7 verified requests out of 25,381 AI bot requests, 10 Sep to 9 Dec 2026). Put getting in, being found and being read ahead of checkout work.
+- Put getting in, being found and being read ahead of checkout work.
 - llms.txt is optional. In StudioHawk's analytics data, sites with one got the same AI assistant visits and search traffic as sites without one.
 - Do not tell anyone to block AI search bots. Blocking training bots is the owner's choice.
 
@@ -29,7 +29,7 @@ An AI gets into your website only if your robots.txt, your firewall and your ser
 - [Do now] **Your firewall or CDN lets them through.** A CDN is the network that serves your site quickly around the world. Since July 2025 Cloudflare asks every new domain whether to allow AI crawlers, and blocking is the default, so a site can shut them out without anyone deciding to. The checker requests your site as each bot does. Tool: AI Crawler Access Checker (https://hawkacademy.co/seo-tools/ai-crawler-access-checker/).
 - [Do next] **You have decided on training bots and search bots separately.** A training bot collects pages to build AI models. A search bot fetches pages to answer a question now, often with a link back to you. You can block one and allow the other. Tool: AI crawlers explained (https://hawkacademy.co/glossary/ai-crawlers).
 - [Do now] **Live pages return 200 and dead pages return 404.** These are status codes, the number a server sends back with every page. A page that says "not found" but sends 200 is a soft 404, and it wastes a bot's visit. Tool: Redirect Checker (https://hawkacademy.co/seo-tools/redirect-checker/).
-- [Do next] **Bots can request pages at a normal pace.** Test: in your hosting or Cloudflare logs, look for 429 responses, the code for "too many requests", sent to AI bots. In our logs, 1,527 requests got one. No logs? Ask your host whether its rate limits treat verified AI bots differently.
+- [Do next] **Bots can request pages at a normal pace.** Test: in your hosting or Cloudflare logs, look for 429 responses, the code for "too many requests", sent to AI bots. No logs? Ask your host whether its rate limits treat verified AI bots differently.
 
 ## 2. Can it find your pages?
 
