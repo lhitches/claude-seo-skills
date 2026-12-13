@@ -1,11 +1,11 @@
 # Claude SEO Skills
 
-> 64 free Claude Skills for SEO and AI search. Built by [Hawk Academy](https://hawkacademy.co) and the [StudioHawk](https://studiohawk.com.au) senior team. Drop into Claude Desktop and run.
+> 65 free Claude Skills for SEO and AI search. Built by [Hawk Academy](https://hawkacademy.co) and the [StudioHawk](https://studiohawk.com.au) senior team. Drop into Claude Desktop and run.
 >
 > **Official site: [claudeseoskills.com.au](https://claudeseoskills.com.au)**, install commands, real sample output from every flagship skill, and the full directory.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-64-orange.svg)](#the-64-skills)
+[![Skills](https://img.shields.io/badge/skills-65-orange.svg)](#the-65-skills)
 [![Hawk Academy](https://img.shields.io/badge/free-Hawk%20Academy-7C3AED.svg)](https://hawkacademy.co/claude-seo-skills)
 
 These are the [Claude](https://www.anthropic.com/claude) Skills [StudioHawk](https://studiohawk.com.au) uses across 500+ live client SEO campaigns. We open-sourced them through [Hawk Academy](https://hawkacademy.co) so any SEO, founder, or in-house marketer can run agency-grade audits and briefs straight inside Claude Desktop, free.
@@ -24,7 +24,7 @@ A short walkthrough of how StudioHawk actually uses these Claude Skills on live 
 
 Most SEO tools are either expensive SaaS subscriptions or one-off paid prompts. Neither is how StudioHawk's own SEO specialists actually work day to day. We run Claude Skills, drop in our own crawl data, and let Claude do the audit, the brief, or the report.
 
-These 64 skills are the exact set our team uses on live client work. Now they live in your Claude Desktop too.
+These 65 skills are the exact set our team uses on live client work. Now they live in your Claude Desktop too.
 
 **Free, MIT-licensed, no upsell.** You will not find a paywall, an email gate, or a "premium tier" in this repo. [Hawk Academy](https://hawkacademy.co) is funded by StudioHawk's agency business. The skills are the giveaway.
 
@@ -109,7 +109,7 @@ If you only want one or two skills, every landing page on [hawkacademy.co/claude
 
 ---
 
-## The 64 skills
+## The 65 skills
 
 Grouped by job. Every link goes to the Hawk Academy landing page with worked examples, sample output, and the install snippet.
 
@@ -178,6 +178,7 @@ Grouped by job. Every link goes to the Hawk Academy landing page with worked exa
 
 | Skill | What it does |
 |---|---|
+| [Agentic Search Checklist](https://hawkacademy.co/resources/agentic-search-checklist) | Checks whether a website is ready for AI agents, check by check, under the six questions an agent asks, from getting in to finishing a task. Reports pass, fail or can't tell with the evidence for each, then the fix and a free tool. |
 | [AI Visibility](https://hawkacademy.co/claude-seo-skills/ai-visibility) | Scores any page on the on-page factors most likely to win an AI citation. Run it before you publish. |
 | [AI Clicks Sorter](https://hawkacademy.co/claude-seo-skills/ai-clicks-sorter) | Reads your Search Console Generative AI export and sorts every page by how Google's AI answers treat it: named but not clicked, quoted and clicked, new-topic winners, answered in full. One thing to do for each. |
 | [AI Citation Monitor](https://hawkacademy.co/claude-seo-skills/ai-citation-monitor) | Tracks whether ChatGPT, Claude, and Perplexity cite your site for the queries that matter. |
