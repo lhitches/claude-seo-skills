@@ -1,6 +1,6 @@
 ---
 name: agentic-search-checklist
-description: Checks whether a website is ready for AI agents and agentic search. Runs 34 checks under six questions (can an AI get in, find your pages, read them, trust you, pick you, finish a task), reports pass or fail with evidence for each, and gives the fix and a free Hawk Academy tool. Use when someone asks if their site is ready for AI agents, agentic search or AI shopping.
+description: Checks whether a website is ready for AI agents and agentic search. Runs 44 checks under six questions (can an AI get in, find your pages, read them, trust you, pick you, finish a task), reports pass or fail with evidence for each, and gives the fix and a free Hawk Academy tool. Use when someone asks if their site is ready for AI agents, agentic search or AI shopping.
 ---
 
 # Agentic Search Checklist
@@ -9,7 +9,7 @@ From Hawk Academy (https://hawkacademy.co/resources/agentic-search-checklist), b
 
 ## How to run it
 
-1. Ask for the website address, and whether the business sells or books online. If it does not, skip question 6.
+1. Ask for the website address, and whether the business sells or books online. If it does not, skip every check marked "If you sell or book online".
 2. Fetch the homepage, robots.txt, the sitemap and two or three important pages. Read only public pages.
 3. Work through the questions in order. For each check, report PASS, FAIL or CAN'T TELL, with the evidence you saw (a line from robots.txt, a status code, a missing tag). Never guess: if you could not see it, say CAN'T TELL and name the tool that can.
 4. Finish with the failed "Do now" checks first, then "Do next", each with one plain fix.
@@ -78,6 +78,16 @@ An AI picks you when your pages state the facts it needs to compare you, in plai
 
 An AI finishes a task on your site only if your buttons, forms and checkout work without a human guessing.
 
+- [Do now] **Every action visible, no hover-only buttons.** Test: without moving your mouse, check you can see every button you need to buy, book or enquire. Google says every action a person or agent must take should be clear in the interface. A button that only appears on hover is easy for an agent to miss.
+- [Do next] **Same layout on every page.** Test: open three product or service pages. The main button should sit in the same place on each. Google warns that agents get confused when a layout keeps shifting, such as an Add to cart button that moves between categories.
+- [Do now] **No see-through pop-ups over buttons.** Test: load the page fresh in a private window. If a pop-up, cookie bar or invisible layer sits over a button, an agent may skip it. Google says an agent can ignore a button that something covers, even when the cover is transparent.
+- [Do now] **Use real buttons and links.** Test: right-click your main button, choose Inspect, and read the tag. It should be a <button> or an <a>. A <div> or <span> made clickable with code fails this check, because agents treat only real buttons and links as clickable by default.
+- [Do next] **role and tabindex when you can't.** If a button has to be a <div>, give it role="button" and tabindex="0". Role tells an agent what the element is, and tabindex lets a keyboard reach it. Test: find it in your accessibility tree (see the Chrome check below). It should show as "button".
+- [Do next] **Pointer cursor on anything clickable.** Test: hover over every button and link. The cursor should turn into a hand. Google calls this pointer cursor a strong signal that something can be clicked.
+- [Do now] **Every form label linked to its field.** Test: click the words beside a form field. If the cursor jumps into the field, the label is linked. In the code, that is a for attribute on the label that matches the field's id. It tells an agent which words belong to which field.
+- [Do next] **No tiny click targets.** Google says anything an agent must click should be visible and larger than 8 square pixels, or the agent's visual check can throw it out as noise. Test: on your phone, tap every button on your contact or checkout page with your thumb. Each one should be easy to hit.
+- [Do now] **Check your accessibility tree in Chrome.** The accessibility tree is the browser's plain list of every button, link and field on a page, with a name and a role for each. Agents read your site through it. Test: open your page in Chrome, right-click, choose Inspect, then open the Accessibility pane. Click your main button and check it shows a role (button or link) and a name that says what it does. Tool: Chrome's accessibility tree guide (https://developer.chrome.com/docs/devtools/accessibility/reference#tree).
+- [Do next] **Watch WebMCP (Google's new agent standard).** WebMCP is a proposed web standard from Google's Chrome team. It lets a site tell agents exactly which actions it offers, such as booking a table. It is in an early preview, so most sites have nothing to switch on yet. Test: ask your developer or website platform whether they plan to support it. Tool: Chrome's WebMCP early preview (https://developer.chrome.com/blog/webmcp-epp).
 - [If you sell or book online] **Buttons and form fields say what they do.** Test: tab through your form with the keyboard. Every field and button should make sense with the design stripped away, because that is how an agent sees it.
 - [If you sell or book online] **Browsing has no CAPTCHA.** Test: open a product page in a private window. A CAPTCHA is the "prove you are human" test, and if one appears before you can browse, move it to checkout.
 - [If you sell or book online] **Your product feed in Merchant Center is complete.** Merchant Center is where Google gets your product data, and its AI shopping answers are built from that feed. Our Merchant Center for AI search guide shows the fields that matter. Tool: Merchant Center Optimizer (https://hawkacademy.co/claude-seo-skills/merchant-center-optimizer).
