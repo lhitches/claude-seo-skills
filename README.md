@@ -151,7 +151,7 @@ Grouped by job. Every link goes to the Hawk Academy landing page with worked exa
 
 | Skill | What it does |
 |---|---|
-| [Ecommerce SEO Audit](https://hawkacademy.co/claude-seo-skills/ecommerce-seo-audit) | Product, collection, and category-page audit. The issues StudioHawk fixes on every ecommerce client. |
+| [Ecommerce SEO Audit](https://hawkacademy.co/claude-seo-skills/ecommerce-seo-audit) | Seven checks for Google and AI search: topic map, off-site mentions, pre-purchase answers, reviews, category copy, Merchant Center match and AI revenue tracking. |
 | [Agentic Product Page Auditor](https://hawkacademy.co/claude-seo-skills/agentic-product-page-auditor) | Audits whether an AI shopping agent can read and buy from your product page. Scores the product graph across six layers and gives one template-level fix per problem, ranked by what blocks a sale. |
 | [B2B SEO Audit](https://hawkacademy.co/claude-seo-skills/b2b-seo-audit) | Long sales cycles, decision committees, and the content that actually converts the buyer. |
 | [SaaS SEO Audit](https://hawkacademy.co/claude-seo-skills/saas-seo-audit) | Feature pages, comparison pages, free tools, and product-led growth content that compounds. |
