@@ -192,7 +192,7 @@ Grouped by job. Every link goes to the Hawk Academy landing page with worked exa
 
 | Skill | What it does |
 |---|---|
-| [Data PR Outreach](https://hawkacademy.co/claude-seo-skills/data-pr-outreach) | The pitch process StudioHawk uses for Digital PR campaigns at scale. |
+| [Data PR Outreach](https://hawkacademy.co/claude-seo-skills/data-pr-outreach) | Finds the story in data you already have, turns it into dated, local and top-list angles, and drafts this week's journalist pitches. |
 | [Competitor Backlink Scanner](https://hawkacademy.co/claude-seo-skills/competitor-backlink-scanner) | Reads a competitor backlink export, removes the sitewide noise and the link types nobody can win, then shortlists the pages worth approaching, qualified on whether the linking page actually ranks rather than on domain authority, with an outreach angle and a draft for each. |
 | [Google Review Handler](https://hawkacademy.co/claude-seo-skills/google-review-handler) | Drafts review responses that protect rank without sounding canned. |
 | [Internal Linking Optimizer](https://github.com/lhitches/claude-seo-skills/blob/main/skills/internal-linking-optimizer.md) | Maps the internal link graph, rescues orphans, feeds starved money pages, and outputs the exact from-page, to-page, anchor and sentence for every placement. |
