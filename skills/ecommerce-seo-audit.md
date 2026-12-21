@@ -1,6 +1,6 @@
 ---
 name: ecommerce-seo-audit
-description: SEO and AI search audit for online stores. Trigger when the user asks to audit an online store, ecommerce site, Shopify, WooCommerce, BigCommerce or Magento store, category page, collection page or product page, or asks why their store is missing from Google or AI answers. Runs seven checks (site architecture and topic map, off-site mentions, pre-purchase answers, reviews with real words, category page copy, Merchant Center match, AI search revenue tracking), gives each one a clear result, and lists the extra data that would complete the checks that need more than a URL.
+description: "Audits an online store for Google and AI search: topic map, off-site mentions, pre-purchase answers, reviews, category copy, Merchant Center and AI revenue, with a fix list."
 ---
 
 # Ecommerce SEO and AI Search Audit
