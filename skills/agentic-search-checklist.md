@@ -59,7 +59,7 @@ An AI trusts you when your site, your schema code and the rest of the web all sa
 
 - [Do now] **Organization schema names your business, logo and profiles.** Check it parses once it is live. Tool: Schema Generator (https://hawkacademy.co/seo-tools/schema-generator/).
 - [Do next] **Each page type has schema that parses.** Article for articles, Product for products, LocalBusiness for a shopfront. Schema that fails to parse is ignored. Schema that disagrees with the page is worse, because it tells a machine something false. Tool: Schema Validator (https://hawkacademy.co/seo-tools/schema-validator/).
-- [Do now] **Your name, address and phone match everywhere.** Your site, Google Business Profile and directories should agree exactly. Tool: Google Trust Scanner (https://hawkacademy.co/seo-tools/google-trust).
+- [Do now] **Your name, address and phone match everywhere.** Your site, Google Business Profile and directories should agree exactly. Tool: Local SEO Audit (https://hawkacademy.co/claude-seo-skills/local-seo-audit).
 - [Do next] **Real people wrote your content, and say so.** A named author with a bio page is easier to trust than "Admin". Tool: Author Authority Builder (https://hawkacademy.co/claude-seo-skills/author-authority-builder).
 - [Do next] **Pages show true published and updated dates.** Test: compare the date on a page with the last time its content really changed. A date tells an AI how current the answer is, so only change it when the content changes.
 - [Do next] **Other sites mention you.** Reviews, press coverage and industry lists are how an AI checks you are real. The tester shows whether AI tools mention you today. Tool: AI Visibility Tester (https://hawkacademy.co/seo-tools/ai-visibility).
