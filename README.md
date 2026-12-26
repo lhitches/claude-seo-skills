@@ -107,6 +107,16 @@ Restart Claude Desktop.
 
 If you only want one or two skills, every landing page on [hawkacademy.co/claude-seo-skills](https://hawkacademy.co/claude-seo-skills) has a one-line `curl` command to install that skill alone. Faster than cloning the whole repo.
 
+### Or install the Five-Seat SEO Team
+
+Five SEO agents for Claude Code: an analyst, a strategist, a writer, a technical specialist and a PR. A team lead runs them in order on your website and waits for your yes between steps. Paste this into Claude Code (version 2.1.275 or later):
+
+```
+/plugin install seo-team --marketplace lhitches/claude-seo-skills
+```
+
+Then type `/seo-team:start`. The files are in [plugins/seo-team](plugins/seo-team). Running the agents takes a paid Claude plan.
+
 ---
 
 ## The 65 skills

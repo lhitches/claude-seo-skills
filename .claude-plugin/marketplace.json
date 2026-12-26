@@ -1,0 +1,11 @@
+{
+  "name": "hawk-academy",
+  "owner": { "name": "Lawrence Hitches", "url": "https://www.lawrencehitches.com/" },
+  "plugins": [
+    {
+      "name": "seo-team",
+      "source": "./plugins/seo-team",
+      "description": "The Five-Seat SEO Team: five SEO agents for Claude (analyst, strategist, writer, technical and PR) and a team lead that runs them in order on your website."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "seo-team",
+  "displayName": "The Five-Seat SEO Team",
+  "version": "1.0.0",
+  "description": "The Five-Seat SEO Team: five SEO agents for Claude (analyst, strategist, writer, technical and PR) and a team lead that runs them in order on your website. Free from Hawk Academy.",
+  "author": {
+    "name": "Lawrence Hitches",
+    "url": "https://www.lawrencehitches.com/"
+  },
+  "homepage": "https://hawkacademy.co/claude-seo-skills/ai-seo-agents",
+  "license": "MIT"
+}
